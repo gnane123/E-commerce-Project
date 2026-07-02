@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Light Theme */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #111827;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Theme */
+body.dark-theme {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+/* ========================= */
+/* Cards */
+/* ========================= */
+
+body.dark-theme .bg-white {
+  background-color: #1e293b !important;
+  color: #f9fafb !important;
+}
+
+body.dark-theme .bg-gray-50,
+body.dark-theme .bg-gray-100 {
+  background-color: #1f2937 !important;
+  color: #f9fafb !important;
+}
+
+/* ========================= */
+/* Text Colors */
+/* ========================= */
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme h5,
+body.dark-theme h6 {
+  color: #ffffff !important;
+}
+
+body.dark-theme p,
+body.dark-theme span,
+body.dark-theme li,
+body.dark-theme label {
+  color: #e5e7eb !important;
+}
+
+body.dark-theme .text-gray-500,
+body.dark-theme .text-gray-600,
+body.dark-theme .text-gray-700,
+body.dark-theme .text-gray-800,
+body.dark-theme .text-gray-900 {
+  color: #e5e7eb !important;
+}
+
+body.dark-theme .text-black {
+  color: #ffffff !important;
+}
+
+/* ========================= */
+/* Inputs */
+/* ========================= */
+
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select {
+  background-color: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+}
+
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder {
+  color: #d1d5db;
+}
+
+/* ========================= */
+/* Smooth Transition */
+/* ========================= */
+
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
